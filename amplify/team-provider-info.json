@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-cpapp-dev-7125a-authRole",
+      "UnauthRoleArn": "arn:aws:iam::338235305579:role/amplify-cpapp-dev-7125a-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::338235305579:role/amplify-cpapp-dev-7125a-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-cpapp-dev-7125a-deployment",
+      "UnauthRoleName": "amplify-cpapp-dev-7125a-unauthRole",
+      "StackName": "amplify-cpapp-dev-7125a",
+      "StackId": "arn:aws:cloudformation:ap-south-1:338235305579:stack/amplify-cpapp-dev-7125a/2037e650-d054-11f0-b54e-02117b407f6b",
+      "AmplifyAppId": "d3juchrnrk5ukc"
+    },
+    "categories": {
+      "auth": {
+        "cpapp3d33229a": {}
+      }
+    }
+  }
+}
